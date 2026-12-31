@@ -7,18 +7,20 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "next lint",
+    "lint": "eslint . --max-warnings 0",
+    "format": "prettier --write .",
+    "check": "eslint . --max-warnings 0 && prettier --check . && tsc --noEmit && next build",
     "test": "echo \"No tests specified\""
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "packageManager": "npm@10.9.4",
+  "packageManager": "pnpm@12.31.0",
   "dependencies": {
     "@base-ui/react": "^1.10.0",
     "class-variance-authority": "^0.7.1",
     "cn": "^0.5.2",
-    "lucide-react": "^1.98.0",
+    "lucide-react": "1.97.0",
     "next": "^16.5.3",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
@@ -31,9 +33,15 @@
     "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
     "autoprefixer": "^10.7.1",
+    "eslint": "^9.39.5",
+    "eslint-config-next": "16.5.3",
     "postcss": "^8.5.35",
+    "prettier": "^3.10.3",
     "tailwindcss": "^4.3.5",
-    "turbo": "^2.11.19",
-    "typescript": "^7.1.2"
+    "turbo": "2.11.18",
+    "typescript": "~6.0.3"
+  },
+  "engines": {
+    "node": ">=22.13"
   }
 }

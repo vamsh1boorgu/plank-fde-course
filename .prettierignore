@@ -1,0 +1,14 @@
+.next/
+.turbo/
+.ibaseiq/
+out/
+build/
+next-env.d.ts
+pnpm-lock.yaml
+
+# Local nested template clone
+/plank-fde-training/
+
+# Managed by next dev and the course template
+/AGENTS.md
+/README.md
