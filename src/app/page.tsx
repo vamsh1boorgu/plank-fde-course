@@ -3,7 +3,7 @@ import { buttonVariants } from "@/components/ui/button";
 
 export default function Home() {
   return (
-    <div className="mx-auto flex min-h-screen w-full max-w-3xl flex-col px-6">
+    <div className="mx-auto flex flex-1 w-full max-w-3xl flex-col px-6">
       <header className="flex items-center justify-between border-b py-4">
         <span className="text-lg font-semibold">WorkBot</span>
         <Link href="/settings" className={buttonVariants({ variant: "link" })}>

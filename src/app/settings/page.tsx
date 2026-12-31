@@ -7,7 +7,7 @@ export const metadata: Metadata = { title: "Settings" };
 
 export default function SettingsPage() {
   return (
-    <main className="mx-auto flex min-h-screen w-full max-w-md flex-col justify-center p-6">
+    <main className="mx-auto flex flex-1 w-full max-w-md flex-col justify-center p-6">
       <h1 className="sr-only">Settings</h1>
       <Card>
         <CardHeader>
