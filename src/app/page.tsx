@@ -1,13 +1,33 @@
+import Link from "next/link";
+import { buttonVariants } from "@/components/ui/button";
+
 export default function Home() {
   return (
-    <main className="flex min-h-screen flex-col items-center justify-between p-24">
-      <div className="z-10 max-w-5xl w-full items-center justify-between font-mono text-sm">
-        <h1 className="text-4xl font-bold">Welcome to Next.js</h1>
-        <p className="mt-4 text-lg">
-          Get started by editing{" "}
-          <code className="bg-gray-100 p-1 rounded">src/app/page.tsx</code>
+    <div className="mx-auto flex min-h-screen w-full max-w-3xl flex-col px-6">
+      <header className="flex items-center justify-between border-b py-4">
+        <span className="text-lg font-semibold">WorkBot</span>
+        <Link href="/settings" className={buttonVariants({ variant: "link" })}>
+          Settings
+        </Link>
+      </header>
+      <main className="flex flex-1 flex-col items-center justify-center gap-6 text-center">
+        <h1 className="text-3xl font-bold">Welcome to WorkBot</h1>
+        <p className="max-w-md text-muted-foreground">
+          WorkBot is an enterprise workflow platform, built week by week during
+          Plank&apos;s AI FDE course.
         </p>
-      </div>
-    </main>
+        <div className="flex flex-wrap justify-center gap-3">
+          <Link href="/settings" className={buttonVariants({ size: "lg" })}>
+            View settings
+          </Link>
+          <a
+            href="/api/health"
+            className={buttonVariants({ variant: "outline", size: "lg" })}
+          >
+            Check health
+          </a>
+        </div>
+      </main>
+    </div>
   );
 }
