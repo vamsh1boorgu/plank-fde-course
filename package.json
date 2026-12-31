@@ -4,9 +4,11 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "dev": "next dev",
-    "build": "next build",
-    "start": "next start"
+    "dev": "turbo run dev",
+    "build": "turbo run build",
+    "start": "turbo run start",
+    "lint": "turbo run lint",
+    "test": "turbo run test"
   },
   "keywords": [],
   "author": "",
@@ -30,6 +32,7 @@
     "autoprefixer": "^10.7.1",
     "postcss": "^8.5.35",
     "tailwindcss": "^4.3.5",
+    "turbo": "^2.11.19",
     "typescript": "^7.1.2"
   }
 }
