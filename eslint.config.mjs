@@ -12,6 +12,5 @@ export default defineConfig([
     "next-env.d.ts",
     ".turbo/**",
     ".ibaseiq/**",
-    "plank-fde-training/**",
   ]),
 ]);
