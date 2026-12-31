@@ -35,9 +35,6 @@ yarn-error.log*
 *.tsbuildinfo
 next-env.d.ts
 
-# Local nested template clone
-/plank-fde-training/
-
 # From the course starter
 dist/
 *.log
